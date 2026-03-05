@@ -1,0 +1,19 @@
+{
+  "type": "module",
+  "name": "turbo-ini",
+  "version": "0.0.2",
+  "description": "Load/verify ini file into javascript object",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "NODE_ENV=testing node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "turbo-verify": "^0.0.1"
+  }
+}
